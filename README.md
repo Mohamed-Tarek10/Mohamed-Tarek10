@@ -30,8 +30,10 @@ Here are some ideas to get you started:
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?lines=AI+%26+ML+Student;Computer+Vision+Enthusiast;AI+Engineer;Building+AI+Agents+%26+RAG+Systems&center=true&width=500&height=50">
 </p>
-🧠 About Me
-AI Engineer | Chairperson at IEEE ManCSC | Ex. Ambassador at IEEE Sensors Council Egypt Chapter & IEEE Day | Ex. Data Science Head at IEEE ManCSC | Ex. Technical Coordinator in IEEE VICTORIS 4.0 | Ex. Team Leader at DEPI | DEPI Graduate | Aspire Leadership Program'25 Alumnus.
+
+<h3 align="center">AI Engineer | Chairperson at IEEE ManCSC | Ex. Ambassador at IEEE Sensors Council Egypt Chapter & IEEE Day | Ex. Data Science Head at IEEE ManCSC | Ex. Technical Coordinator in IEEE VICTORIS 4.0 | Ex. Team Leader at DEPI | DEPI Graduate | Aspire Leadership Program'25 Alumnus.
+</h3>
+
 
 - AI & Machine Learning Student passionate about building intelligent systems
 - Interested in Computer Vision, Image Processing, NLP, AI Agents, and RAG Systems
