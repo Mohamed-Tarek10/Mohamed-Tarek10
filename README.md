@@ -42,12 +42,12 @@ Here are some ideas to get you started:
 - Hardworking developer focused on innovation and real-world impact
 
 🚀 Current Focus
-🖼️ Image Processing & Computer Vision
-🤖 AI Agents & Autonomous Systems
-📚 Retrieval-Augmented Generation (RAG)
-🧠 Deep Learning with PyTorch
-🤖 Robotics & Intelligent Systems
-🌍 AI Open-source Models
+- 🖼️ Image Processing & Computer Vision
+- 🤖 AI Agents & Autonomous Systems
+- 📚 Retrieval-Augmented Generation (RAG)
+- 🧠 Deep Learning with PyTorch
+- 🤖 Robotics & Intelligent Systems
+- 🌍 AI Open-source Models
 
 
 ## 🚀 Tech Stack
