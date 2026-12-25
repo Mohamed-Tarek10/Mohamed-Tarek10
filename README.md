@@ -23,19 +23,20 @@ Here are some ideas to get you started:
 
 <!-- Typing animation under it -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=AI+%26+ML+Student;Computer+Vision+%7C+NLP+%7C+AI+Agents;Building+RAG+Systems;Innovate+Your+World+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=AI+%26+ML+Student;Computer+Vision+%7C+NLP+%7C+AI+Agents;Building+RAG+Systems;Innovate+Your+World" />
 </p>
 <h1 align="center">Hi 👋, I'm Mohamed Tarek</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=AI+%26+ML+Student;Computer+Vision+Enthusiast;Future+AI+Engineer;Building+AI+Agents+%26+RAG+Systems&center=true&width=500&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=AI+%26+ML+Student;Computer+Vision+Enthusiast;AI+Engineer;Building+AI+Agents+%26+RAG+Systems&center=true&width=500&height=50">
 </p>
 🧠 About Me
+AI Engineer | Chairperson at IEEE ManCSC | Ex. Ambassador at IEEE Sensors Council Egypt Chapter & IEEE Day | Ex. Data Science Head at IEEE ManCSC | Ex. Technical Coordinator in IEEE VICTORIS 4.0 | Ex. Team Leader at DEPI | DEPI Graduate | Aspire Leadership Program'25 Alumnus.
 
-🎓 AI & Machine Learning Student passionate about building intelligent systems
-👁️ Interested in Computer Vision, Image Processing, NLP, AI Agents, and RAG Systems
-🤖 Exploring the future of AI through practical projects and continuous learning
-🔥 Hardworking developer focused on innovation and real-world impact
+- AI & Machine Learning Student passionate about building intelligent systems
+- Interested in Computer Vision, Image Processing, NLP, AI Agents, and RAG Systems
+- Exploring the future of AI through practical projects and continuous learning
+- Hardworking developer focused on innovation and real-world impact
 
 🚀 Current Focus
 🖼️ Image Processing & Computer Vision
