@@ -35,13 +35,13 @@ Here are some ideas to get you started:
 </h4>
 
 ------
-
+## About Me:
 - AI & Machine Learning Student passionate about building intelligent systems
 - Interested in Computer Vision, Image Processing, NLP, AI Agents, and RAG Systems
 - Exploring the future of AI through practical projects and continuous learning
 - Hardworking developer focused on innovation and real-world impact
 
-🚀 Current Focus
+## 🚀 Current Focus:
 - 🖼️ Image Processing & Computer Vision
 - 🤖 AI Agents & Autonomous Systems
 - 📚 Retrieval-Augmented Generation (RAG)
@@ -50,7 +50,7 @@ Here are some ideas to get you started:
 - 🌍 AI Open-source Models
 
 
-## 🚀 Tech Stack
+## 🚀 Tech Stack:
 🐍 Programming Languages
 📊 Data Science & AI
 👁️ Computer Vision & Image Processing
@@ -59,7 +59,7 @@ Here are some ideas to get you started:
 📌 Featured Projects
 🖼️ Image Processing Repository
 
-🔹 Topics Covered
+## 🔹 Topics Covered:
 - Image transformations
 - Filtering & enhancement
 - Geometric operations
@@ -67,7 +67,7 @@ Here are some ideas to get you started:
 - Color processing
 - Computer vision fundamentals
 
-🛠️ Technologies
+## 🛠️ Technologies:
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,tensorflow,sklearn,html,css,kotlin,c,git,github,vscode" />
 </p></p>
@@ -85,7 +85,7 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/Pillow-3776AB?style=for-the-badge"/>
 </p>
 
-🤖 Machine Learning & Deep Learning Projects
+## 🤖 Machine Learning & Deep Learning Projects:
 
 Projects exploring AI models, neural networks, and practical ML/DL applications.
 
