@@ -60,12 +60,12 @@ Here are some ideas to get you started:
 🖼️ Image Processing Repository
 
 🔹 Topics Covered
-Image transformations
-Filtering & enhancement
-Geometric operations
-Edge detection
-Color processing
-Computer vision fundamentals
+- Image transformations
+- Filtering & enhancement
+- Geometric operations
+- Edge detection
+- Color processing
+- Computer vision fundamentals
 
 🛠️ Technologies
 <p align="center">
