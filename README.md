@@ -89,13 +89,13 @@ Here are some ideas to get you started:
 
 Projects exploring AI models, neural networks, and practical ML/DL applications.
 
-🌱 Currently Learning
-AI Agents
-RAG Pipelines
-Advanced Computer Vision
-Robotics
-LLM Applications
-AI System Design
+- 🌱 Currently Learning
+- AI Agents
+- RAG Pipelines
+- Advanced Computer Vision
+- Robotics
+- LLM Applications
+- AI System Design
 
 <h2>📈 Activity Graph</h2>
 
@@ -106,11 +106,12 @@ AI System Design
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Mohamed-Tarek10&theme=tokyonight&no-frame=true&margin-w=15"/>
 </p>
-🎯 Goals
-✅ Build impactful AI systems
-✅ Contribute to innovative AI projects
-✅ Become an advanced AI Engineer specialized in intelligent systems
-✅ Keep learning and teaching technology
+
+## 🎯 Goals: 
+- ✅ Build impactful AI systems
+- ✅ Contribute to innovative AI projects
+- ✅ Become an advanced AI Engineer specialized in intelligent systems
+- ✅ Keep learning and teaching technology
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Mohamed-Tarek10&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
